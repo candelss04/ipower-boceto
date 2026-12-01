@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>iPower Gym · Inicio</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&amp;family=Barlow+Condensed:wght@700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+</style>
+</helmet>
+<div style="background:#0A0A0A;color:#F4F4F0;font-family:'Barlow',Arial,sans-serif;font-size:18px;line-height:1.5;min-height:1800px">
+
+<header style="border-bottom:1px solid #2A2A2A">
+<div style="max-width:1200px;margin:0 auto;padding:20px 32px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<a href="#inicio" style="font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:34px;letter-spacing:1px">i<span style="color:{{accent}}">Power</span></a>
+<nav style="display:flex;flex-wrap:wrap;gap:28px;align-items:center">
+<a href="#porque">Por qué iPower</a>
+<a href="#acceso">Acceso 24/7</a>
+<a href="#contacto">Contacto</a>
+<a href="#plaza" style="background:{{accent}};color:#0A0A0A;font-weight:500;padding:12px 22px">Solicitar plaza</a>
+</nav>
+</div>
+</header>
+
+<section id="inicio" style="max-width:1200px;margin:0 auto;padding:72px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px;align-items:center">
+<div style="display:flex;flex-direction:column;gap:24px">
+<span style="color:{{accent}};text-transform:uppercase;letter-spacing:3px;font-size:15px;font-weight:500">GIMNASIO DE ALTO RENDIMIENTO · CIUDAD REAL</span>
+<h1 style="margin:0;font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(52px,8vw,104px);line-height:0.95">ENTRENA sin colas.<br><span style="color: rgb(255, 45, 45)">Abierto 24/7.</span></h1>
+<p style="margin:0;color:#B5B5B5;max-width:500px">Un gimnasio para quien entrena de verdad: equipamiento específico, aforo limitado y un ambiente enfocado en progresar.</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<a href="#plaza" style="background:{{accent}};color:#0A0A0A;font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:22px;letter-spacing:1px;padding:16px 32px">Solicitar plaza</a>
+<a href="#porque" style="border:2px solid #F4F4F0;font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:22px;letter-spacing:1px;padding:14px 30px">Conoce el gimnasio</a>
+</div>
+</div>
+<img src="./assets/dc872da55ac98ff3a3bde4fdd45a2cf6.jpg" alt="image" width="1200" height="1600" style="max-width: 100%; height: 738px; display: block; object-fit: cover; width: 631px; aspect-ratio: 1200 / 1600; object-position: 50% 69.1782%">
+</section>
+
+<section id="porque" style="border-top:1px solid #2A2A2A;border-bottom:1px solid #2A2A2A;background:#111">
+<div style="max-width:1200px;margin:0 auto;padding:72px 32px;display:flex;flex-direction:column;gap:40px">
+<h2 style="margin:0;font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:56px">¿POR QUÉ ELEGIR IPOWER?</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px">
+<div style="background:#1A1A1A;padding:32px;display:flex;flex-direction:column;gap:12px;border-top:4px solid {{accent}}">
+<span style="color:{{accent}};font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:40px">01</span>
+<h3 style="margin:0;font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:30px">HALTEROFILIA, POWERLIFTING Y BODYBUILDER</h3>
+<p style="margin:0;color:#B5B5B5">Equipamiento específico y un ambiente pensado para el rendimiento y la progresión. Sin máquinas genéricas ni clases masivas.</p>
+</div>
+<div style="background:#1A1A1A;padding:32px;display:flex;flex-direction:column;gap:12px;border-top:4px solid {{accent}}">
+<span style="color:{{accent}};font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:40px">02</span>
+<h3 style="margin:0;font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:30px">Acceso 24 horas, 365 días</h3>
+<p style="margin:0;color:#B5B5B5">Entra a entrenar a cualquier hora del día o de la noche con el sistema de acceso inteligente (app o código).</p>
+</div>
+<div style="background:#1A1A1A;padding:32px;display:flex;flex-direction:column;gap:12px;border-top:4px solid {{accent}}">
+<span style="color:{{accent}};font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:40px">03</span>
+<h3 style="margin:0;font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:30px">Aforo limitado</h3>
+<p style="margin: 0; color: #B5B5B5; height: 104px">Nunca está masificado y no hay que esperar por un rack o una barra pero no olvides solicitar plaza para no quedarte sin la tuya.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="acceso" style="background:{{accent}};color:#0A0A0A">
+<div style="max-width:1200px;margin:0 auto;padding:56px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;align-items:center">
+<h2 style="margin:0;font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(56px,8vw,96px);line-height:1">24/7<br>365 días</h2>
+<p style="margin:0;font-size:22px">Sin horarios que te limiten. Tu entrenamiento se adapta a tu vida, no al revés.</p>
+</div>
+</section>
+
+<section id="plaza" style="max-width:1200px;margin:0 auto;padding:72px 32px;display:flex;flex-direction:column;gap:20px;align-items:flex-start">
+<h2 style="margin:0;font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:56px">Solicita tu plaza</h2>
+<p style="margin:0;color:#B5B5B5;max-width:560px">Las plazas son limitadas para que el gimnasio siga sin masificarse. Rellena la solicitud y te contestamos.</p>
+<a href="#plaza" style="background:{{accent}};color:#0A0A0A;font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:22px;letter-spacing:1px;padding:16px 32px">Ir al formulario de solicitud</a>
+</section>
+
+<section id="contacto" style="border-top:1px solid #2A2A2A;max-width:1200px;margin:0 auto;padding:72px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<h2 style="margin:0;font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;text-transform:uppercase;font-size:56px">Ven a vernos</h2>
+<p style="margin:0">iPower Gym<br>Calle Esperanza, 3<br>Ciudad Real</p>
+<p style="margin:0">Teléfono:&nbsp;614335607<br>Correo: ipower.strength@gmail.com<br>Instagram: ipower.strength</p>
+</div>
+<div style="min-height:320px;background:#161616;border:1px solid #2A2A2A;overflow:hidden">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3101.012661179584!2d-3.930842528836621!3d38.992207400000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd6bc3874e883525%3A0x39301624a4d767eb!2sIPower!5e0!3m2!1ses!2ses!4v1796148809741!5m2!1ses!2ses" width="100%" height="100%" style="border:0;min-height:320px;display:block" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+</section>
+
+<footer style="border-top:1px solid #2A2A2A">
+<div style="max-width:1200px;margin:0 auto;padding:28px 32px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;color:#B5B5B5;font-size:15px"><span>© iPower Gym · Ciudad Real</span><span>ipower.strength · Aviso legal · Privacidad</span></div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#FF2D2D"},"":{"width":1360,"height":1800}}'>
+class Component extends DCLogic {
+renderVals() {
+return { accent: this.props.accent ?? '#FF2D2D' };
+}
+}
+</script>
+</body>
+</html>
