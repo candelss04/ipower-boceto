@@ -1,0 +1,16 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1360,
+      "h": 2200,
+      "title": "Página principal",
+      "expand": "fill"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}
